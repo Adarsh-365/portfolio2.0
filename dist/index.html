@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Adarsh Tayde — Portfolio City</title>
+<meta name="description" content="Drive through Adarsh Tayde’s interactive portfolio, from Anuradha Engineering College and NIT Warangal to AI engineering at Intel. Explore projects, skills and awards.">
+<link rel="icon" href="town/avatar.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="city" aria-label="Adarsh Tayde’s portfolio city">
+<canvas id="world" aria-label="Drive using the arrow keys or WASD. Choose a building or use City map to visit a stop."></canvas>
+<div id="pins"></div>
+<header>
+<button id="profile" class="raised" aria-label="About Adarsh Tayde">
+<span class="portrait"><img src="town/avatar.webp" alt=""></span>
+<span><strong>Adarsh Tayde</strong><small>AI/ML Engineer</small></span>
+</button>
+<nav>
+<button class="raised round" id="sound" aria-label="Turn sound on" title="Turn sound on" aria-pressed="false" data-icon="mute"></button>
+<button class="raised" id="map" aria-label="City map" data-icon="map"><span>City map</span></button>
+<button class="raised sun" id="contact" aria-label="Contact" data-icon="mail"><span>Contact</span></button>
+</nav>
+</header>
+<button id="mini" class="raised" aria-label="Open city map"><canvas id="radar" width="360" height="360"></canvas><span>N</span></button>
+<div class="zoom">
+<button class="raised round" id="reset" aria-label="Return to start" title="Return to start" data-icon="home"></button>
+<div class="raised pair"><button id="plus" aria-label="Zoom in" data-icon="plus"></button><button id="minus" aria-label="Zoom out" data-icon="minus"></button></div>
+</div>
+<div class="guide">
+<div class="drive"><span class="keys"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span> Drive</div>
+<div class="click" data-icon="mouse">Click a building</div>
+</div>
+<div id="pad" aria-label="Driving controls"><button data-key="up" aria-label="Drive north">▲</button><button data-key="left" aria-label="Drive west">◀</button><button data-key="down" aria-label="Drive south">▼</button><button data-key="right" aria-label="Drive east">▶</button></div>
+<button id="near" hidden class="raised sun"></button>
+<div id="trip" hidden role="status"></div>
+<div id="loading"><img src="town/avatar.webp" alt="">Building the city…</div>
+</main>
+<dialog id="panel" aria-labelledby="title">
+<button class="close" data-icon="x" aria-label="Close"></button>
+<div id="page"></div>
+</dialog>
+<noscript>Please enable JavaScript to drive through the portfolio.</noscript>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>
